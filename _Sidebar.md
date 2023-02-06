@@ -45,4 +45,4 @@
 
 ### 4. [[Access to measurements]]
 
-### 5. [[Update of  new firmware versions]] 
+### 5. [[Update of new firmware versions]] 
