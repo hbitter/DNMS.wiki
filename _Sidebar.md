@@ -23,7 +23,7 @@
 ### 5. [[Update neuer Firmware Versionen]] 
 
 
-# [[Home - english version]]
+# [[Home - english version|Home]]
 
 ## User Manual 
 ### 1. [[Introduction and Overview]]
