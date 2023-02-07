@@ -1,1 +1,1 @@
-![](Images/DNMS_Einrichtung_Kurzanleitung_größer110.jpg)
+![](Images/DNMS_Einrichtung_Kurzanleitung_größer.jpg)
