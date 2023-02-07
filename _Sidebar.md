@@ -32,7 +32,7 @@
 ### 1. [[Introduction and Overview]]
 
 1.1 [[Noise - what is noise and how is it measured?|Noise - what is noise and how is it measured]]<br>
-1.2 [[Ambient noise - why is monitoring importent?|Ambient noise - why is monitoring importent]]<br>
+1.2 [[Ambient noise - why is monitoring important?|Ambient noise - why is monitoring important]]<br>
 1.3 [[Setup and components of DNMS]]<br>
 1.4 [[Storage of measurements]]<br>
 1.5 [[Further reports]]<br>
