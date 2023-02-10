@@ -1,3 +1,3 @@
-![](Images/DNMS_Einrichtung_Kurzanleitung.jpg)
+![](Images/DNMS_Einbindung_ins_WLAN.jpg)
 
 
