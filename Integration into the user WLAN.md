@@ -1,1 +1,1 @@
-![](Images/DNMS_integration_into_WLAN_en.jpg)
+![](Images/DNMS_Einbindung_ins_WLAN-3.drawio_Schatten.png)
